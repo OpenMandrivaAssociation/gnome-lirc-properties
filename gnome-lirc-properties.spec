@@ -16,6 +16,7 @@ Requires:	polkit
 Requires:	pygtk2.0
 Requires:	lirc >= %{lirc_version} lirc-remotes >= %{lirc_version}
 
+BuildRequires:	make
 BuildRequires:	python-devel
 BuildRequires:	polkit-1-devel gtk2-devel
 BuildRequires:	gnome-doc-utils
