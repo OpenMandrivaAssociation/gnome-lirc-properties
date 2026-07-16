@@ -2,7 +2,7 @@
 
 Name:		gnome-lirc-properties
 Version:	0.5.1
-Release:	%mkrel 3
+Release:	4
 Summary:	Infrared Remote Controls setup tool
 
 Group:		System/Configuration/Hardware
